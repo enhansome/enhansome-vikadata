@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "vikadata",
                 "repo": "vika.js",
-                "stars": 133,
+                "stars": 132,
                 "topics": [
                   "database",
                   "javascript-sdk",
@@ -842,7 +842,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:26:41.707Z",
+    "last_updated": "2026-11-28T22:07:48.788Z",
     "original_repository_info": {
       "archived": false,
       "description": "🙀 A list of awesome projects / resources / SDKs / frameworks that make Vikadata even more awesome. 🤪  https://vika.cn/developers",
