@@ -87,7 +87,7 @@ reject repetivie work and create more effective workflow.
 
 ### 第三方开源
 
-* [widget-docx-generator](https://github.com/kwp-lab/vikadata-widget-docx-generator) ⭐ 18 | 🐛 2 | 🌐 TypeScript | 📅 2023-11-28 Word 文档生成器
+* [widget-docx-generator](https://github.com/kwp-lab/vikadata-widget-docx-generator) ⭐ 18 | 🐛 1 | 🌐 TypeScript | 📅 2023-11-28 Word 文档生成器
 * [widget-rent-map](https://github.com/laboonly/widgets-rent-map) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2022-06-02 地图信息展示小程序
 * [widget-radar](https://github.com/kwp-lab/vikadata-widget-radar) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2022-01-31 雷达图小程序
 * [widget-import-from-excel](https://github.com/xukecheng/vikadata-widget-import-from-excel) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2023-03-27 Excel 追加导入小程序
@@ -109,4 +109,4 @@ reject repetivie work and create more effective workflow.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

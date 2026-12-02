@@ -540,7 +540,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2023-11-28T08:37:21Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "kwp-lab",
                 "repo": "vikadata-widget-docx-generator",
                 "stars": 18,
@@ -842,7 +842,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:45:52.878Z",
+    "last_updated": "2026-12-02T13:05:59.358Z",
     "original_repository_info": {
       "archived": false,
       "description": "🙀 A list of awesome projects / resources / SDKs / frameworks that make Vikadata even more awesome. 🤪  https://vika.cn/developers",
