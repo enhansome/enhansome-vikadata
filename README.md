@@ -31,11 +31,11 @@ reject repetivie work and create more effective workflow.
 你可以通过阅读[《入门指南》](https://vika.cn/developers/api/quick-start)来快速上手体验维格表 API。
 
 * JavaScript: [vika.js](https://github.com/vikadata/vika.js) ⭐ 132 | 🐛 2 | 🌐 TypeScript | 📅 2025-01-07 - Official Vika JavaScript SDK
-* Python: [vika.py](https://github.com/vikadata/vika.py) ⭐ 84 | 🐛 10 | 🌐 Python | 📅 2024-02-06 - Official Vika Python SDK
+* Python: [vika.py](https://github.com/vikadata/vika.py) ⚠️ Archived - Official Vika Python SDK
 
 ### 👨‍💻社区维护的 SDK
 
-* Java: [vika.java](https://github.com/vikadata/vika.java) ⭐ 34 | 🐛 6 | 🌐 Java | 📅 2024-04-03 - Third party vika Java SDK
+* Java: [vika.java](https://github.com/vikadata/vika.java) ⭐ 34 | 🐛 5 | 🌐 Java | 📅 2026-12-29 - Third party vika Java SDK
 * Golang: [vika.go](https://github.com/vikadata/vika.go) ⭐ 17 | 🐛 1 | 🌐 Go | 📅 2023-07-04 - Third party vika Golang SDK
 * PHP: [vika.php](https://github.com/vikadata/vika.php) ⭐ 8 | 🐛 0 | 🌐 PHP | 📅 2023-07-04 - Third party vika PHP SDK
 
@@ -43,7 +43,7 @@ reject repetivie work and create more effective workflow.
 
 ### 第三方开源
 
-* [wechat-openai-qa-bot](https://github.com/choogoo/wechat-openai-qa-bot) ⭐ 432 | 🐛 31 | 🌐 TypeScript | 📅 2025-11-13 微信智能问答机器人系统
+* [wechat-openai-qa-bot](https://github.com/choogoo/wechat-openai-qa-bot) ⭐ 431 | 🐛 31 | 🌐 TypeScript | 📅 2025-11-13 微信智能问答机器人系统
 * [vikadata-uploader](https://github.com/kwp-lab/picgo-plugin-vikadata) ⭐ 13 | 🐛 2 | 🌐 TypeScript | 📅 2022-11-01 基于 Picgo 的维格表附件上传插件
 * [vikadata-faq-engine](https://github.com/kwp-lab/vika-faq-engine) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-29 企业微信话术库
 * [vikadata-downloader](https://github.com/kwp-lab/vika-downloader) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2022-07-28 维格表附件批量下载器
@@ -109,4 +109,4 @@ reject repetivie work and create more effective workflow.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._

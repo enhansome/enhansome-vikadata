@@ -39,17 +39,17 @@
               "description": "Official Vika Python SDK",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Vika is a API-based SaaS database platform for users and developers，here's Python SDK for integration. 维格表(vika.cn)官方 Python SDK, 让你轻松集成维格表的 可视化API数据库能力。",
                 "homepage": null,
                 "id": 297921140,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2024-02-06T05:08:55Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-24T10:22:44Z",
+                "open_issues": 8,
                 "owner": "vikadata",
                 "repo": "vika.py",
-                "stars": 84,
+                "stars": 81,
                 "topics": [
                   "vika"
                 ]
@@ -75,8 +75,8 @@
                 "id": 306858167,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2024-04-03T14:52:36Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-29T06:54:52Z",
+                "open_issues": 5,
                 "owner": "vikadata",
                 "repo": "vika.java",
                 "stars": 34,
@@ -163,7 +163,7 @@
                 "open_issues": 31,
                 "owner": "atorber",
                 "repo": "chatflow",
-                "stars": 432,
+                "stars": 431,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:01:02.762Z"
@@ -842,7 +842,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T13:05:59.358Z",
+    "last_updated": "2027-01-01T21:43:32.195Z",
     "original_repository_info": {
       "archived": false,
       "description": "🙀 A list of awesome projects / resources / SDKs / frameworks that make Vikadata even more awesome. 🤪  https://vika.cn/developers",
@@ -854,7 +854,7 @@
       "open_issues": 3,
       "owner": "vikadata",
       "repo": "awesome-vikadata",
-      "stars": 127,
+      "stars": 126,
       "topics": [
         "api",
         "awesome",
